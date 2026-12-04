@@ -20,7 +20,7 @@ namespace DQB2ProcessEditor
 
 		public String ItemNameFilter
 		{
-			get => field;
+			get;
 			set
 			{
 				field = value;
@@ -30,7 +30,7 @@ namespace DQB2ProcessEditor
 
 		public UInt16 ItemCategoryIndex
 		{
-			get => field;
+			get;
 			set
 			{
 				field = value;
